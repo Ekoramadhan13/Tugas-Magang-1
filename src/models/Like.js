@@ -1,12 +1,9 @@
-const { DataTypes } = require("sequelize");
+const { DataTypes, Model } = require("sequelize");
 const sequelize = require("../config/database");
 
-const Like = sequelize.define("likes", {
-  id: {
-    type: DataTypes.INTEGER,
-    primaryKey: true,
-    autoIncrement: true
-  },
+class Like extends Model {}
+
+Like.init({
   postId: {
     type: DataTypes.INTEGER,
     allowNull: false
@@ -15,6 +12,9 @@ const Like = sequelize.define("likes", {
     type: DataTypes.INTEGER,
     allowNull: false
   }
+}, {
+  sequelize,
+  modelName: "likes"
 });
 
 module.exports = Like;
