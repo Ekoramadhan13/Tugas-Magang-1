@@ -69,3 +69,29 @@ DELETE
 <img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051025" src="https://github.com/user-attachments/assets/a8407216-2913-4b04-b655-f06086ccc175" />
 <img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051037" src="https://github.com/user-attachments/assets/438d6509-77e2-4d1e-961b-1ae5881a052b" />
 
+Pengujian CRUD Comment
+
+POST
+
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051415" src="https://github.com/user-attachments/assets/434b5938-2d07-4fe5-89db-5683c00574d9" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051424" src="https://github.com/user-attachments/assets/6e48488c-b5bb-4177-b97c-61a5fc2bdc07" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051437" src="https://github.com/user-attachments/assets/5b500591-bfea-482a-9c92-5bb0f53c35bb" />
+
+GET
+
+
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051611" src="https://github.com/user-attachments/assets/ef0fbeb0-16df-49db-bad4-828db9b23510" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051628" src="https://github.com/user-attachments/assets/84532fb0-d7ee-4cda-a280-c09d6b9b9e3d" />
+
+PUT
+
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051742" src="https://github.com/user-attachments/assets/475ad43c-3709-48ca-bd65-2795a093693c" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051754" src="https://github.com/user-attachments/assets/ca493ed7-3705-4953-a376-083410f0dd24" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051806" src="https://github.com/user-attachments/assets/a1ff512c-4656-4dcd-8b73-a6607917d092" />
+
+DELETE
+
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051908" src="https://github.com/user-attachments/assets/6ffa8ecd-4337-4f6c-918b-3ccf3c5602c8" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051919" src="https://github.com/user-attachments/assets/0452780b-aa25-49bd-a8cc-a1c131000369" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051930" src="https://github.com/user-attachments/assets/f12c3b4c-df6a-4931-8c4d-a2e6b9b3f9ad" />
+
