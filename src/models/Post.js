@@ -1,9 +1,14 @@
-const { DataTypes } = require("sequelize");
+const { DataTypes, Model } = require("sequelize");
 const sequelize = require("../config/database");
 
-const Post = sequelize.define("posts", {
+class Post extends Model {}
+
+Post.init({
   title: DataTypes.STRING,
   content: DataTypes.TEXT
+}, {
+  sequelize,
+  modelName: "posts"
 });
 
 module.exports = Post;
