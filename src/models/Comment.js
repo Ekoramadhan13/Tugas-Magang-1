@@ -1,15 +1,21 @@
-const jwt = require("jsonwebtoken");
+const { DataTypes, Model } = require("sequelize");
+const sequelize = require("../config/database");
 
-module.exports = (req, res, next) => {
-  const authHeader = req.headers.authorization;
-  if (!authHeader) return res.status(401).json({ message: "Token tidak ada" });
+class Comment extends Model {}
 
-  const token = authHeader.split(" ")[1];
+Comment.init({
+  content: DataTypes.TEXT,
+  postId: {
+    type: DataTypes.INTEGER,
+    allowNull: false
+  },
+  userId: {
+    type: DataTypes.INTEGER,
+    allowNull: false
+  }
+}, {
+  sequelize,
+  modelName: "comments"
+});
 
-  jwt.verify(token, process.env.JWT_SECRET, (err, decoded) => {
-    if (err) return res.status(403).json({ message: "Token tidak valid" });
-
-    req.userId = decoded.id;
-    next();
-  });
-};
+module.exports = Comment;
