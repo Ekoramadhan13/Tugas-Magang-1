@@ -95,3 +95,23 @@ DELETE
 <img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051919" src="https://github.com/user-attachments/assets/0452780b-aa25-49bd-a8cc-a1c131000369" />
 <img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 051930" src="https://github.com/user-attachments/assets/f12c3b4c-df6a-4931-8c4d-a2e6b9b3f9ad" />
 
+
+Pengujian CRUD like
+
+POST
+
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 052229" src="https://github.com/user-attachments/assets/46cad1bd-f087-460f-8857-0b9a582db400" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 052243" src="https://github.com/user-attachments/assets/b836cd59-1afd-49cb-ade3-545fb99d8f77" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 052257" src="https://github.com/user-attachments/assets/f0e33d7e-1fcd-43d7-b5cc-0e985ce14a4d" />
+
+GET
+
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 052336" src="https://github.com/user-attachments/assets/2786c27a-c2a8-47f4-8345-ee2d7a50aa51" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 052349" src="https://github.com/user-attachments/assets/f3881c16-07e3-4fc7-80e3-2dbf40a2bc1f" />
+
+DELETE
+
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 052438" src="https://github.com/user-attachments/assets/79adc29e-4970-4e87-bcd6-b64238eaf975" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 052447" src="https://github.com/user-attachments/assets/ec021fda-4688-4a24-a176-c16557c86b95" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 052500" src="https://github.com/user-attachments/assets/422e2a45-e446-4cf9-ac38-47a36fa095c2" />
+
