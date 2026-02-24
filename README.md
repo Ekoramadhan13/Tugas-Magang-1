@@ -39,3 +39,8 @@ DELETE
 <img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 045708" src="https://github.com/user-attachments/assets/5baffabc-2ae5-45bf-a8e4-3533a285f6fd" />
 <img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 045721" src="https://github.com/user-attachments/assets/7d2023c5-0a8b-49b9-b5c5-f3b3f14b8b4d" />
 
+Implementasi token JWT
+
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 050013" src="https://github.com/user-attachments/assets/5fded451-955c-42f7-bc16-ae1f08775957" />
+<img width="1920" height="1080" alt="Cuplikan layar 2026-02-25 050029" src="https://github.com/user-attachments/assets/433528bf-ce51-4ad9-a217-f260cfbefbc6" />
+
